@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A feature-card carousel built on CSS scroll-snap with arrows, dots, drag and keyboard support.">
+    <meta name="author" content="MetaSkillGroup">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="style.css">
+    <title>SnapDeck | Scroll-Snap Feature Carousel</title>
+</head>
+
+<body>
+    <main class="page">
+        <header class="hero">
+            <svg class="hero__logo" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+                <rect x="2" y="12" width="10" height="24" rx="3" fill="currentColor" opacity="0.4" />
+                <rect x="15" y="6" width="18" height="36" rx="4" fill="currentColor" />
+                <rect x="36" y="12" width="10" height="24" rx="3" fill="currentColor" opacity="0.4" />
+            </svg>
+
+            <h1 class="hero__title">Everything you need to scroll</h1>
+            <p class="hero__text">Swipe, drag, click, or use your arrow keys to explore the features.</p>
+        </header>
+
+        <section class="carousel" id="carousel" aria-roledescription="carousel" aria-label="Features">
+            <div class="carousel__viewport">
+                <button class="arrow arrow--prev" type="button" aria-label="Previous card">
+                    <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
+                </button>
+
+                <ul class="track" tabindex="0" aria-label="Feature cards. Use left and right arrow keys to move.">
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-flashlight-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Fast by Default</h2>
+                        <p class="card__text">Native scrolling keeps every swipe smooth, even on budget phones.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Fast by Default"> Learn more
+                            <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                    </li>
+
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-smartphone-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Touch Friendly</h2>
+                        <p class="card__text">Swipe with your thumb and each card settles neatly into place.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Touch Friendly">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 3 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-drag-move-2-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Drag to Scroll</h2>
+                        <p class="card__text">Mouse users can grab the row and fling it with gentle momentum.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Drag to Scroll">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 4 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-keyboard-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Keyboard Ready</h2>
+                        <p class="card__text">Focus the carousel and move one card with the arrow keys.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Keyboard Ready">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 5 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-radio-button-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Smart Dots</h2>
+                        <p class="card__text">The dots follow your position as you scroll through the cards.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Smart Dots">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 6 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-arrow-left-right-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Simple Arrows</h2>
+                        <p class="card__text">Step forward or back by exactly one card at a time.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Simple Arrows">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 7 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-layout-grid-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Responsive</h2>
+                        <p class="card__text">Shows more cards as the screen gets wider, using only CSS.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Responsive">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 8 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-contrast-drop-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Soft Edges</h2>
+                        <p class="card__text">A faded mask hints that there is more content to explore.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Soft Edges">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 9 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-palette-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">Easy Theming</h2>
+                        <p class="card__text">Change colours, radius and shadows from a few CSS variables.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about Easy Theming">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Card 10 -->
+                    <li class="card">
+                        <span class="card__icon"><i class="ri-code-s-slash-line" aria-hidden="true"></i></span>
+                        <h2 class="card__title">No Frameworks</h2>
+                        <p class="card__text">Built with plain HTML, CSS and JavaScript, nothing extra.</p>
+                        <a class="card__link" href="#carousel" aria-label="Learn more about No Frameworks">
+                            Learn more <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+
+                <button class="arrow arrow--next" type="button" aria-label="Next card">
+                    <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <!-- Dots are created by script.js -->
+            <div class="dots" role="group" aria-label="Choose a card"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
